@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <h1>Student Registration Form:</h1>
+
+  <form action="#" method="get">
+    <p>
+      <label for="name"><b>Name:</b></label>
+      <input type="text" id="name" name="name" required>
+    </p>
+    <p>
+      <label for="email"><b>Email:</b></label>
+      <input type="email" id="email" name="email" required>
+    </p>
+    <p>
+      <label for="phone"><b>Phone Number:</b></label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+    </p>
+    <p>
+      <label for="dob"><b>Date of Birth:</b></label>
+      <input type="date" id="dob" name="dob" required>
+    </p>
+
+    <fieldset>
+      <legend><b>Gender</b></legend>
+      <label><input type="radio" name="gender" value="Male" required> Male</label>
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </fieldset>
+
+    <p>
+      <label for="course"><b>Course:</b></label>
+      <select id="course" name="course" required>
+        <option value="">-- Select a course --</option>
+        <option value="B.Tech CSE">B.Tech CSE</option>
+        <option value="B.Tech IT">B.Tech IT</option>
+        <option value="BCA">BCA</option>
+        <option value="MCA">MCA</option>
+      </select>
+    </p>
+    <button type="submit"><b>Submit Registration</b></button>
+    <button type="reset">Reset</button>
+  </form>
+
+  <h2>Sample Student Records:</h2>
+  <table border="2" cellpadding="10">
+    <thead>
+      <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Abhishek Kumar</td><td>101</td><td>B.Tech CSE</td></tr>
+      <tr><td>Shanu Soni</td><td>102</td><td>B.Tech IT</td></tr>
+      <tr><td>Aditya Raj</td><td>103</td><td>BCA</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
